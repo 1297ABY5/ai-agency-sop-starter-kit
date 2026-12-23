@@ -1,0 +1,6 @@
+Workflow Name,Frequency per Month,Minutes per Run,Loaded Hourly Cost (USD),Monthly Labor Cost (USD),Est. Automation Coverage %,Monthly Savings (USD),One-Time Build Cost (USD),Payback Months
+EXAMPLE: Lead intake and CRM entry,400,6,30,1200.00,70,840.00,2500.00,3.0
+EXAMPLE: Support ticket tagging and routing,1500,2,22,1100.00,75,825.00,1800.00,2.2
+EXAMPLE: Invoice data extraction,300,5,28,700.00,80,560.00,2200.00,3.9
+EXAMPLE: Weekly performance report assembly,4,120,45,360.00,60,216.00,1500.00,6.9
+EXAMPLE: Meeting notes summarising and follow-up drafts,80,20,40,1066.67,65,693.33,1200.00,1.7
